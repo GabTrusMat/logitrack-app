@@ -100,8 +100,8 @@ const ProfileScreen = () => {
                </View>
             </View>
          )}
-         // O novo código adiciona a função handleUserManagement, que navega para a tela de gerenciamento de usuários.
-         // O novo código também define a constante isAdmin para verificar se o usuário é administrador.
+         {/* O novo código adiciona a função handleUserManagement, que navega para a tela de gerenciamento de usuários. */}
+         {/* O novo código também define a constante isAdmin para verificar se o usuário é administrador. */}
 
          <View style={styles.section}>
             <Text style={styles.sectionTitle}>Preferências</Text>
